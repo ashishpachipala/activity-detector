@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+data/
+*.sqlite3*
+alerts.csv
+live-status.json
+smoke-result.txt
+build/
+dist/
+*.spec
+*.joblib
